@@ -1,3 +1,4 @@
+// Fixed text keeps the output stable across runs.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 mkdirSync("/output", { recursive: true });
